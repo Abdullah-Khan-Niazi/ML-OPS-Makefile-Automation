@@ -1,0 +1,11 @@
+Prediction Summary
+==================
+
+Total predictions: 179
+Predicted survived: 61
+Predicted not survived: 118
+Survival rate: 34.08%
+
+Actual survived: 69
+Actual not survived: 110
+Prediction accuracy: 0.7989

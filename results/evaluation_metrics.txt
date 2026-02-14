@@ -1,0 +1,45 @@
+============================================================
+Model Evaluation Metrics
+============================================================
+
+Summary Metrics:
+------------------------------------------------------------
+Accuracy:     0.7989
+Precision:    0.7705
+Recall:       0.6812
+F1-Score:     0.7231
+Specificity:  0.8727
+Sensitivity:  0.6812
+ROC AUC:      0.8329
+
+Confusion Matrix:
+------------------------------------------------------------
+                 Predicted
+                 Not Survived  Survived
+Actual
+Not Survived         96            14
+Survived             22            47
+
+Detailed Metrics:
+------------------------------------------------------------
+True Positives:   47
+True Negatives:   96
+False Positives:  14
+False Negatives:  22
+
+Classification Report:
+------------------------------------------------------------
+              precision    recall  f1-score   support
+
+Not Survived       0.81      0.87      0.84       110
+    Survived       0.77      0.68      0.72        69
+
+    accuracy                           0.80       179
+   macro avg       0.79      0.78      0.78       179
+weighted avg       0.80      0.80      0.80       179
+
+============================================================
+Total Predictions: 179
+Correct Predictions: 143
+Incorrect Predictions: 36
+============================================================

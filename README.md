@@ -28,7 +28,7 @@ ML-OPS-Assignment-1/
 
 ## Prerequisites
 
-- Python 3.7 or higher
+- Python 3.13 or higher
 - GNU Make (for Windows, install via chocolatey or use Git Bash)
 - Git (for version control)
 
@@ -243,53 +243,13 @@ This removes:
 All Python dependencies are managed through `requirements.txt`:
 
 ```
-numpy==1.24.3
-pandas==2.0.3
-scikit-learn==1.3.0
-matplotlib==3.7.2
-seaborn==0.12.2
-joblib==1.3.1
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
 ```
-
-## Troubleshooting
-
-### Make Command Not Found (Windows)
-
-Install GNU Make using one of these methods:
-
-- **Chocolatey**: `choco install make`
-- **Git Bash**: Use the built-in make command
-- **WSL**: Install Windows Subsystem for Linux
-
-### Python Not Found
-
-Ensure Python is installed and added to PATH:
-
-```bash
-python --version
-```
-
-### Module Import Errors
-
-Reinstall dependencies:
-
-```bash
-make setup
-```
-
-or manually:
-
-```bash
-pip install -r requirements.txt
-```
-
-## Design Principles
-
-1. **Modularity**: Each pipeline stage is a separate Python script
-2. **Dependency Management**: Makefile tracks file dependencies
-3. **Reproducibility**: Fixed random seeds and deterministic processing
-4. **Automation**: No manual intervention required
-5. **Error Handling**: Each script validates inputs and provides clear error messages
 
 ## Running Tests
 

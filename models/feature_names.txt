@@ -1,0 +1,1 @@
+pclass,age,sibsp,parch,fare,sex_encoded,embarked_encoded,family_size,is_alone,fare_per_person,age_group,fare_group
