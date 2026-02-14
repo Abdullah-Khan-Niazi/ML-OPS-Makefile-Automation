@@ -37,8 +37,8 @@ ML-OPS-Assignment-1/
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd ML-OPS-Assignment-1
+git clone https://github.com/Abdullah-Khan-Niazi/ML-OPS-Makefile-Automation.git
+cd ML-OPS-Makefile-Automation
 ```
 
 ### 2. Install Dependencies
